@@ -9,3 +9,7 @@ The site includes Arianne's letter, photo gallery, four participant lists (18 Li
 GitHub Pages: Settings → Pages → Deploy from a branch → main → /(root).
 
 The QR code is publicly visible on the website. Confirm that it is the intended active payment QR before sharing the invitation.
+
+
+## Background music
+The invitation's floating background-music player expects `arianne-background.mp3` in the repository root. Upload the supplied MP3 with that exact filename. Music starts after the visitor taps **Tap to Enter** and can be paused or resumed with the floating control. Browser/device audio policies require this guest interaction; sound cannot be forced to autoplay before a tap.
