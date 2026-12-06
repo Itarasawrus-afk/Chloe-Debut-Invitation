@@ -4,11 +4,11 @@ Digital invitation for December 20, 2026 at 5:00 PM, Tres Hijos Resort, Sto. Dom
 
 ## Before enabling GitHub Pages
 Upload these five image files to the repository root (same level as index.html):
-- arianne-childhood-1.jpeg
-- arianne-childhood-2.jpeg
-- arianne-portrait-red-dress.jpeg
-- arianne-childhood-4.jpeg
-- arianne-gcash-qr.jpeg
+- arianne-childhood-1.jpg
+- arianne-childhood-2.jpg
+- arianne-portrait-red-dress.jpg
+- arianne-childhood-4.jpg
+- arianne-gcash-qr.png
 
 Then open **Settings → Pages**, select **Deploy from a branch**, choose **main** and **/(root)**, and save.
 
