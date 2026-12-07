@@ -1,15 +1,16 @@
 # Arianne Chloe Velilla — The Debut
 
-Digital invitation for December 20, 2026 at 5:00 PM, Tres Hijos Resort, Sto. Domingo, Albay, Philippines.
+Invitation website for December 20, 2026 at 5:00 PM (Philippine time), at Tres Hijos Hotel & Resort, Sto. Domingo, Albay, Philippines.
 
-The website is connected to the five image files already uploaded to the repository: four childhood/portrait photographs and the InstaPay QR image (IMG_5121.jpeg).
+## Features
+- Whimsical lavender, blush, ivory and floral ornamental design
+- Responsive layouts and decorative borders
+- Arianne's personal letter
+- Countdown to the event (days, hours, minutes, seconds)
+- Photo gallery (the full chronological album will be added after the photo folder is uploaded)
+- Four participant traditions: 18 Lilies, 18 Candles, 18 Blue Bills, and 18 Treasures
+- Gift Guide with InstaPay QR
+- Background music: arianne-background.mp3; begins after the visitor taps Open Your Invitation and can be paused/resumed with the floating control
+- Venue directions
 
-The site includes Arianne's letter, photo gallery, four participant lists (18 Lilies, 18 Candles, 18 Blue Bills, 18 Treasures), Gift Guide, Spotify player, dress code, countdown, and Google Maps link.
-
-GitHub Pages: Settings → Pages → Deploy from a branch → main → /(root).
-
-The QR code is publicly visible on the website. Confirm that it is the intended active payment QR before sharing the invitation.
-
-
-## Background music
-The invitation's floating background-music player expects `arianne-background.mp3` in the repository root. Upload the supplied MP3 with that exact filename. Music starts after the visitor taps **Tap to Enter** and can be paused or resumed with the floating control. Browser/device audio policies require this guest interaction; sound cannot be forced to autoplay before a tap.
+The InstaPay QR is publicly visible. Confirm it is the intended active QR before sharing the site.
