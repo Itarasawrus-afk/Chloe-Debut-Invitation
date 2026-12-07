@@ -17,4 +17,4 @@ The InstaPay QR is publicly visible. Confirm it is the intended active QR before
 
 
 ## Chronological gallery assets
-The gallery expects the 18 numbered photographs at `photos/1.jpg` through `photos/18.jpg`. Upload the numbered JPGs from the supplied ZIP into a repository folder named `photos` (do not upload the ZIP as the only asset). The gallery displays 16 photos per page, advances automatically every 7 seconds, supports swipe and previous/next controls, and has a pause/resume control. The extra unnumbered JPG in the ZIP is not included because its chronological position is not identified.
+The root-level `photos.zip` is loaded directly by the invitation. It contains `weh_cute/1.jpg` through `weh_cute/18.jpg`; the extra UUID-named photo is not included because its chronological position is unknown. The gallery displays 16 photos per page, advances automatically every 7 seconds, supports swipe and previous/next controls, and has a pause/resume control. The page uses JSZip from jsDelivr to read the archive in the browser.
